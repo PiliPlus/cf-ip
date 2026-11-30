@@ -1,0 +1,9 @@
+config.json
+git_sync.ps1
+git_sync.sh
+*.bak*
+*.log
+.run.lock
+ipinfo_cache.txt
+valid_tokens.txt
+__pycache__/
